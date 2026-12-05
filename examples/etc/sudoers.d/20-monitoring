@@ -1,0 +1,3 @@
+monitor	ALL = (root) NOPASSWD: /usr/lib/nagios/plugins/, check_disk
+Defaults:monitor !requiretty
+@include ../extra/backup

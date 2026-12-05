@@ -1,0 +1,24 @@
+# Synthetic owner/group/mode facts about the audited host. Paths are POSIX.
+[[paths]]
+path = "/opt/app/bin/deploy.sh"
+owner = "deploy"
+group = "deploy"
+mode = "0755"
+
+[[paths]]
+path = "/opt/app/bin"
+owner = "root"
+group = "deploy"
+mode = "0775"
+
+[[paths]]
+path = "/usr/local/bin/backup-run"
+owner = "root"
+group = "root"
+mode = "0755"
+
+[[paths]]
+path = "/usr/local/bin/migrate"
+owner = "root"
+group = "root"
+mode = "0755"

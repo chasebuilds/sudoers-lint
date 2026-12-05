@@ -1,0 +1,31 @@
+# Synthetic example policy for sudoers-lint. Not taken from any real host.
+Defaults	env_reset
+Defaults	mail_badpass
+Defaults	secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+Defaults:deploy	env_keep += "PYTHONPATH LANG"
+Defaults!/usr/bin/sudoreplay !use_pty
+
+User_Alias	ADMINS = alice, %wheel
+User_Alias	WEBOPS = bob, carol
+Runas_Alias	WEBUSERS = www-data, nginx
+Host_Alias	WEB = web01, web02, web03
+Cmnd_Alias	SHELLS = /bin/sh, /bin/bash, /usr/bin/zsh
+Cmnd_Alias	WEBCTL = /usr/bin/systemctl reload nginx.service, \
+		 /usr/bin/systemctl restart nginx.service, \
+		 /usr/bin/journalctl -u nginx.service
+
+root	ALL=(ALL:ALL) ALL
+ADMINS	ALL=(ALL:ALL) ALL
+
+WEBOPS	WEB = (root) NOPASSWD: WEBCTL
+WEBOPS	WEB = (WEBUSERS) /usr/bin/php /srv/www/artisan *
+
+# Helpdesk was meant to be restricted. It is not.
+helpdesk ALL = (ALL) ALL, !SHELLS, !/bin/su
+
+# The NOPASSWD below never applies: the broader rule on the next line also matches
+# apt-get, and sudo uses the last match.
+dave	ALL = (root) NOPASSWD: /usr/bin/apt-get update
+dave	ALL = (ALL) ALL
+
+@includedir /etc/sudoers.d

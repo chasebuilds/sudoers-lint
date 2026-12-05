@@ -1,0 +1,3 @@
+# /etc/group format, synthetic
+wheel:x:10:erin,frank
+webops:x:1001:bob,carol

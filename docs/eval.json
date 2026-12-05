@@ -1,0 +1,197 @@
+{
+  "files_per_seed": 60,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "rows": [
+    {
+      "rule": "SL001",
+      "name": "nopasswd-all",
+      "planted": 65,
+      "tp": 65,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL002",
+      "name": "all-commands",
+      "planted": 187,
+      "tp": 187,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL003",
+      "name": "shell-escape",
+      "planted": 141,
+      "tp": 115,
+      "fp": 0,
+      "fn": 26,
+      "precision": 1.0,
+      "recall": 0.816
+    },
+    {
+      "rule": "SL004",
+      "name": "wildcard",
+      "planted": 118,
+      "tp": 118,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL005",
+      "name": "relative-path",
+      "planted": 35,
+      "tp": 35,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL006",
+      "name": "writable-command",
+      "planted": 55,
+      "tp": 55,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL007",
+      "name": "env-keep-dangerous",
+      "planted": 56,
+      "tp": 56,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL008",
+      "name": "setenv",
+      "planted": 33,
+      "tp": 33,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL009",
+      "name": "env-reset-disabled",
+      "planted": 22,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL010",
+      "name": "use-pty",
+      "planted": 54,
+      "tp": 54,
+      "fp": 24,
+      "fn": 0,
+      "precision": 0.692,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL011",
+      "name": "secure-path",
+      "planted": 55,
+      "tp": 55,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL012",
+      "name": "negation-blacklist",
+      "planted": 60,
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL013",
+      "name": "runas-all",
+      "planted": 60,
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL014",
+      "name": "duplicate-rule",
+      "planted": 22,
+      "tp": 22,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL015",
+      "name": "shadowed-rule",
+      "planted": 95,
+      "tp": 69,
+      "fp": 0,
+      "fn": 26,
+      "precision": 1.0,
+      "recall": 0.726
+    },
+    {
+      "rule": "SL016",
+      "name": "parse-error",
+      "planted": 35,
+      "tp": 35,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL018",
+      "name": "undefined-alias",
+      "planted": 31,
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "rule": "SL019",
+      "name": "authenticate-disabled",
+      "planted": 31,
+      "tp": 31,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  ],
+  "overall": {
+    "tp": 1103,
+    "fp": 24,
+    "fn": 52,
+    "precision": 0.979,
+    "recall": 0.955
+  }
+}

@@ -1,0 +1,6 @@
+# Deploy pipeline account
+deploy	ALL = (root) NOPASSWD: /opt/app/bin/deploy.sh, /usr/bin/rsync, \
+	SETENV: /usr/local/bin/migrate
+deploy	ALL = (root) NOPASSWD: /usr/bin/vim /etc/app/config.yml
+Cmnd_Alias LOGS = /usr/bin/less /var/log/app/*, /usr/bin/tail -f /var/log/app/*
+deploy	ALL = (root) NOEXEC: LOGS
