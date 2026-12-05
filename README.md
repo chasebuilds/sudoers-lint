@@ -177,6 +177,11 @@ python -m pytest
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [ssh-audit-lite](https://github.com/chasebuilds/ssh-audit-lite): offline sshd_config and key auditor
+- [win-baseline](https://github.com/chasebuilds/win-baseline): Windows hardening baseline comparator
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
